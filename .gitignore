@@ -1,0 +1,42 @@
+# Variáveis de ambiente e credenciais locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+/.aws/credentials
+/.aws/sso/cache/
+/.aws/cli/cache/
+*.pem
+*.key
+
+# Autenticação, sessões e logs locais do Codex
+/.codex/auth.json
+/.codex/history.jsonl
+/.codex/sessions/
+/.codex/archived_sessions/
+/.codex/log/
+/.codex/*.sqlite*
+
+# Ambientes e caches do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Dependências e artefatos de build
+node_modules/
+dist/
+build/
+*.egg-info/
+
+# Arquivos temporários e logs
+*.log
+*.swp
+.DS_Store
+Thumbs.db
